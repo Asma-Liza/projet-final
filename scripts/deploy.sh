@@ -19,7 +19,7 @@ if curl -fsS http://localhost:8081 >/dev/null; then
   echo "Déploiement réussi"
 else
   # Afficher le message d'échec
-  echo "Échec du déploiement : le site ne répond pas"
+  echo "Échec du déploiement : le site ne répond pas" >&2
   # Sortir avec un code d'erreur
   exit 1
 fi
