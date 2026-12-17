@@ -69,3 +69,17 @@ et se termine avec `exit 1`.
 - Liza : la configuration GitHub, le `Dockerfile`, le `.dockerignore`,
   le script de statistiques `scripts/stats.sh` et la complétion de ce README avec les captures.
 - Chacune a relu le travail de l'autre sur GitHub avant chaque fusion.
+
+## Captures
+
+### Déploiement réussi
+
+![Déploiement réussi](captures/deploy.png)
+
+### Statistiques du conteneur
+
+![Statistiques du conteneur](captures/stats.png)
+
+### Site via curl
+
+![Site via curl](captures/curl.png)
