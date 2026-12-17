@@ -31,6 +31,7 @@ Prérequis : Ubuntu (ou WSL2 sous Windows) avec Git, Docker et curl installés.
        ./scripts/deploy.sh
 
    Le script doit afficher `Déploiement réussi`.
+   Au premier déploiement, Docker télécharge l'image `php:8.4-apache`, ce qui peut prendre quelques minutes.
 
 4. Vérifier que le site répond :
 
