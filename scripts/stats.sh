@@ -14,7 +14,7 @@ ERRORS=$(printf '%s\n' "$LOGS" | grep -Ec ' 404 ' || true)
 # Si aucune visite n'est enregistrée, l'afficher et s'arrêter proprement
 if [ "$TOTAL" -eq 0 ]; then
   echo "Aucune visite enregistrée pour le conteneur $CONTAINER"
-  exit 0
+  exit 1
 fi
 # Trouver l'adresse IP qui a fait le plus de requêtes
 TOP_IP=$(printf '%s\n' "$LOGS" | awk '{print $1}' | sort | uniq -c | sort -nr | head -n 1 | awk '{print $2 " (" $1 " requêtes)"}')
